@@ -31,7 +31,7 @@ SOLUTIONS: list[str] = []
 # ---------------------------------------------------------------- helpers
 
 def normalize(value: str, kind: str) -> str:
-    value = value.strip().lower().replace(" ", "")
+    value = value.replace("﻿", "").strip().lower().replace(" ", "")
     if kind == "list":
         parts = [p for p in value.split(",") if p]
         return ",".join(sorted(parts))
