@@ -1,0 +1,9 @@
+{
+  "title": "Credential phishing and jump host compromise at a telco",
+  "tlp": "TLP:?",
+  "first_seen_utc": "2026-11-14T00:31:00Z",
+  "iocs": [
+    { "type": "ip",     "value": "",  "comment": "" },
+    { "type": "domain", "value": "",  "comment": "" }
+  ]
+}

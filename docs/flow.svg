@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="960" height="300" rx="14" fill="#0f1720"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6b7a"/>
+    </marker>
+  </defs>
+
+  <!-- sources -->
+  <g font-size="12" fill="#9fb0c0">
+    <text x="40" y="58">SIEM</text>
+    <text x="40" y="98">IDS / flows</text>
+    <text x="40" y="138">EDR</text>
+    <text x="40" y="178">mail reports</text>
+    <text x="40" y="218">customer calls</text>
+  </g>
+  <g stroke="#5b6b7a" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <path d="M128 54 C170 54 170 140 205 140"/>
+    <path d="M128 94 C170 94 170 140 205 140"/>
+    <path d="M128 134 L205 140"/>
+    <path d="M128 174 C170 174 170 140 205 140"/>
+    <path d="M128 214 C170 214 170 140 205 140"/>
+  </g>
+
+  <!-- SOC -->
+  <rect x="210" y="95" width="170" height="90" rx="10" fill="#18324a" stroke="#3d8bd9"/>
+  <text x="295" y="128" text-anchor="middle" font-size="17" font-weight="600" fill="#e8f1fa">SOC  24/7</text>
+  <text x="295" y="150" text-anchor="middle" font-size="12" fill="#9fc4ea">triage, priority</text>
+  <text x="295" y="168" text-anchor="middle" font-size="11" fill="#6f8ea9">mission 1</text>
+
+  <path d="M380 140 L455 140" stroke="#e5484d" stroke-width="2" marker-end="url(#a)"/>
+  <text x="417" y="130" text-anchor="middle" font-size="11" fill="#e5484d">P1</text>
+
+  <!-- CERT -->
+  <rect x="460" y="40" width="250" height="200" rx="10" fill="#2a1b1f" stroke="#e5484d"/>
+  <text x="585" y="70" text-anchor="middle" font-size="17" font-weight="600" fill="#fae8e9">CERT on-call</text>
+  <g font-size="12" fill="#f0c4c6">
+    <text x="482" y="104">2  phishing for staff logins</text>
+    <text x="482" y="134">3  SIM swap by an insider</text>
+    <text x="482" y="164">4  DNS amplification DDoS</text>
+    <text x="482" y="194">5  jump host forensics</text>
+  </g>
+  <text x="585" y="226" text-anchor="middle" font-size="11" fill="#a9787b">investigate, mitigate, forensics</text>
+
+  <path d="M710 140 L785 140" stroke="#5b6b7a" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <!-- report -->
+  <rect x="790" y="95" width="140" height="90" rx="10" fill="#1d2a1d" stroke="#46a758"/>
+  <text x="860" y="128" text-anchor="middle" font-size="16" font-weight="600" fill="#e7f6e9">Report</text>
+  <text x="860" y="150" text-anchor="middle" font-size="12" fill="#a8d8b0">NIS2 + IOC share</text>
+  <text x="860" y="168" text-anchor="middle" font-size="11" fill="#6f9a76">mission 6</text>
+
+  <text x="40" y="276" font-size="12" fill="#5b6b7a">One night at NKT, a fictional Dutch telco. Every mission is one step of the same incident.</text>
+</svg>

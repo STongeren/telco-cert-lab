@@ -1,0 +1,215 @@
+Nov 13 23:00:39 jump-ops-01 sshd[26306]: Accepted publickey for ops-anne from 10.10.4.21 port 48370 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:04:22 jump-ops-01 sshd[2950]: Accepted publickey for ops-anne from 10.10.4.21 port 57368 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:08:53 jump-ops-01 sshd[27426]: Accepted publickey for ops-anne from 10.10.4.21 port 55257 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:12:15 jump-ops-01 sshd[31520]: Accepted publickey for ops-anne from 10.10.4.21 port 41699 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:16:10 jump-ops-01 sshd[14182]: Accepted publickey for ops-anne from 10.10.4.21 port 43709 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:20:30 jump-ops-01 sshd[14476]: Accepted publickey for ops-anne from 10.10.4.21 port 48079 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:24:34 jump-ops-01 sshd[20806]: Accepted publickey for ops-anne from 10.10.4.21 port 43341 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:28:15 jump-ops-01 sshd[25959]: Accepted publickey for ops-anne from 10.10.4.21 port 40429 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:32:13 jump-ops-01 sshd[11158]: Accepted publickey for ops-anne from 10.10.4.21 port 53374 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:36:11 jump-ops-01 sshd[7229]: Accepted publickey for ops-anne from 10.10.4.21 port 52761 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:40:48 jump-ops-01 sshd[6547]: Accepted publickey for ops-anne from 10.10.4.21 port 42357 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:44:39 jump-ops-01 sshd[6151]: Accepted publickey for ops-anne from 10.10.4.21 port 54576 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:48:08 jump-ops-01 sshd[30554]: Accepted publickey for ops-anne from 10.10.4.21 port 40058 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 13 23:52:00 jump-ops-01 sshd[27349]: Accepted publickey for ops-anne from 10.10.4.21 port 46863 ssh2: ED25519 SHA256:q2Ln0tYc
+Nov 14 00:20:00 jump-ops-01 sshd[30587]: Failed password for invalid user root from 198.51.100.23 port 35434 ssh2
+Nov 14 00:20:07 jump-ops-01 sshd[12277]: Failed password for invalid user root from 198.51.100.23 port 39479 ssh2
+Nov 14 00:20:14 jump-ops-01 sshd[30708]: Failed password for invalid user root from 198.51.100.23 port 47669 ssh2
+Nov 14 00:20:21 jump-ops-01 sshd[8710]: Failed password for invalid user pi from 198.51.100.23 port 50503 ssh2
+Nov 14 00:20:28 jump-ops-01 sshd[8451]: Failed password for invalid user root from 198.51.100.23 port 52630 ssh2
+Nov 14 00:20:35 jump-ops-01 sshd[2706]: Failed password for invalid user oracle from 198.51.100.23 port 39790 ssh2
+Nov 14 00:20:42 jump-ops-01 sshd[7438]: Failed password for invalid user test from 198.51.100.23 port 43595 ssh2
+Nov 14 00:20:49 jump-ops-01 sshd[4134]: Failed password for invalid user root from 198.51.100.23 port 38644 ssh2
+Nov 14 00:20:56 jump-ops-01 sshd[28784]: Failed password for invalid user test from 198.51.100.23 port 39874 ssh2
+Nov 14 00:21:03 jump-ops-01 sshd[2110]: Failed password for invalid user ubuntu from 198.51.100.23 port 49206 ssh2
+Nov 14 00:21:10 jump-ops-01 sshd[25189]: Failed password for invalid user ubuntu from 198.51.100.23 port 52214 ssh2
+Nov 14 00:21:17 jump-ops-01 sshd[12156]: Failed password for invalid user test from 198.51.100.23 port 32163 ssh2
+Nov 14 00:21:24 jump-ops-01 sshd[12029]: Failed password for invalid user test from 198.51.100.23 port 56821 ssh2
+Nov 14 00:21:31 jump-ops-01 sshd[12347]: Failed password for invalid user oracle from 198.51.100.23 port 52820 ssh2
+Nov 14 00:21:38 jump-ops-01 sshd[17484]: Failed password for invalid user root from 198.51.100.23 port 45768 ssh2
+Nov 14 00:21:45 jump-ops-01 sshd[3867]: Failed password for invalid user pi from 198.51.100.23 port 35771 ssh2
+Nov 14 00:21:52 jump-ops-01 sshd[26569]: Failed password for invalid user test from 198.51.100.23 port 30749 ssh2
+Nov 14 00:21:59 jump-ops-01 sshd[15247]: Failed password for invalid user test from 198.51.100.23 port 57685 ssh2
+Nov 14 00:22:06 jump-ops-01 sshd[27812]: Failed password for invalid user admin from 198.51.100.23 port 47991 ssh2
+Nov 14 00:22:13 jump-ops-01 sshd[14332]: Failed password for invalid user oracle from 198.51.100.23 port 41999 ssh2
+Nov 14 00:22:20 jump-ops-01 sshd[2297]: Failed password for invalid user ubuntu from 198.51.100.23 port 57565 ssh2
+Nov 14 00:22:27 jump-ops-01 sshd[25191]: Failed password for invalid user oracle from 198.51.100.23 port 31531 ssh2
+Nov 14 00:22:34 jump-ops-01 sshd[8439]: Failed password for invalid user root from 198.51.100.23 port 50437 ssh2
+Nov 14 00:22:41 jump-ops-01 sshd[10063]: Failed password for invalid user admin from 198.51.100.23 port 54763 ssh2
+Nov 14 00:22:48 jump-ops-01 sshd[18793]: Failed password for invalid user oracle from 198.51.100.23 port 41284 ssh2
+Nov 14 00:22:55 jump-ops-01 sshd[19193]: Failed password for invalid user test from 198.51.100.23 port 59252 ssh2
+Nov 14 00:23:02 jump-ops-01 sshd[17166]: Failed password for invalid user test from 198.51.100.23 port 55414 ssh2
+Nov 14 00:23:09 jump-ops-01 sshd[26523]: Failed password for invalid user admin from 198.51.100.23 port 49325 ssh2
+Nov 14 00:23:16 jump-ops-01 sshd[11694]: Failed password for invalid user test from 198.51.100.23 port 58170 ssh2
+Nov 14 00:23:23 jump-ops-01 sshd[4987]: Failed password for invalid user admin from 198.51.100.23 port 44187 ssh2
+Nov 14 00:23:30 jump-ops-01 sshd[18806]: Failed password for invalid user root from 198.51.100.23 port 41165 ssh2
+Nov 14 00:23:37 jump-ops-01 sshd[6856]: Failed password for invalid user ubuntu from 198.51.100.23 port 41882 ssh2
+Nov 14 00:23:44 jump-ops-01 sshd[25023]: Failed password for invalid user test from 198.51.100.23 port 39033 ssh2
+Nov 14 00:23:51 jump-ops-01 sshd[12238]: Failed password for invalid user ubuntu from 198.51.100.23 port 33017 ssh2
+Nov 14 00:23:58 jump-ops-01 sshd[12032]: Failed password for invalid user pi from 198.51.100.23 port 40380 ssh2
+Nov 14 00:24:05 jump-ops-01 sshd[4562]: Failed password for invalid user root from 198.51.100.23 port 56174 ssh2
+Nov 14 00:24:12 jump-ops-01 sshd[25630]: Failed password for invalid user pi from 198.51.100.23 port 34878 ssh2
+Nov 14 00:24:19 jump-ops-01 sshd[17852]: Failed password for invalid user pi from 198.51.100.23 port 40135 ssh2
+Nov 14 00:24:26 jump-ops-01 sshd[3590]: Failed password for invalid user root from 198.51.100.23 port 53597 ssh2
+Nov 14 00:24:33 jump-ops-01 sshd[19482]: Failed password for invalid user admin from 198.51.100.23 port 49682 ssh2
+Nov 14 00:24:40 jump-ops-01 sshd[9777]: Failed password for invalid user oracle from 198.51.100.23 port 31042 ssh2
+Nov 14 00:24:47 jump-ops-01 sshd[13266]: Failed password for invalid user pi from 198.51.100.23 port 49462 ssh2
+Nov 14 00:24:54 jump-ops-01 sshd[23330]: Failed password for invalid user test from 198.51.100.23 port 44931 ssh2
+Nov 14 00:25:01 jump-ops-01 sshd[3825]: Failed password for invalid user oracle from 198.51.100.23 port 34771 ssh2
+Nov 14 00:25:08 jump-ops-01 sshd[28268]: Failed password for invalid user pi from 198.51.100.23 port 31072 ssh2
+Nov 14 00:25:15 jump-ops-01 sshd[29473]: Failed password for invalid user oracle from 198.51.100.23 port 40950 ssh2
+Nov 14 00:25:22 jump-ops-01 sshd[25975]: Failed password for invalid user root from 198.51.100.23 port 34278 ssh2
+Nov 14 00:25:29 jump-ops-01 sshd[22656]: Failed password for invalid user ubuntu from 198.51.100.23 port 34350 ssh2
+Nov 14 00:25:36 jump-ops-01 sshd[7531]: Failed password for invalid user oracle from 198.51.100.23 port 33494 ssh2
+Nov 14 00:25:43 jump-ops-01 sshd[6890]: Failed password for invalid user oracle from 198.51.100.23 port 42222 ssh2
+Nov 14 00:25:50 jump-ops-01 sshd[15783]: Failed password for invalid user admin from 198.51.100.23 port 57680 ssh2
+Nov 14 00:25:57 jump-ops-01 sshd[16848]: Failed password for invalid user test from 198.51.100.23 port 34626 ssh2
+Nov 14 00:26:04 jump-ops-01 sshd[7547]: Failed password for invalid user ubuntu from 198.51.100.23 port 57926 ssh2
+Nov 14 00:26:11 jump-ops-01 sshd[17995]: Failed password for invalid user ubuntu from 198.51.100.23 port 44861 ssh2
+Nov 14 00:26:18 jump-ops-01 sshd[12410]: Failed password for invalid user pi from 198.51.100.23 port 53904 ssh2
+Nov 14 00:26:25 jump-ops-01 sshd[11536]: Failed password for invalid user oracle from 198.51.100.23 port 38979 ssh2
+Nov 14 00:26:32 jump-ops-01 sshd[31552]: Failed password for invalid user oracle from 198.51.100.23 port 43231 ssh2
+Nov 14 00:26:39 jump-ops-01 sshd[14353]: Failed password for invalid user root from 198.51.100.23 port 33688 ssh2
+Nov 14 00:26:46 jump-ops-01 sshd[22544]: Failed password for invalid user ubuntu from 198.51.100.23 port 35878 ssh2
+Nov 14 00:26:53 jump-ops-01 sshd[13091]: Failed password for invalid user oracle from 198.51.100.23 port 58436 ssh2
+Nov 14 00:27:00 jump-ops-01 sshd[18117]: Failed password for invalid user root from 198.51.100.23 port 32920 ssh2
+Nov 14 00:27:07 jump-ops-01 sshd[27625]: Failed password for invalid user test from 198.51.100.23 port 46881 ssh2
+Nov 14 00:27:14 jump-ops-01 sshd[18476]: Failed password for invalid user ubuntu from 198.51.100.23 port 58422 ssh2
+Nov 14 00:27:21 jump-ops-01 sshd[27756]: Failed password for invalid user test from 198.51.100.23 port 32067 ssh2
+Nov 14 00:27:28 jump-ops-01 sshd[21250]: Failed password for invalid user test from 198.51.100.23 port 52760 ssh2
+Nov 14 00:27:35 jump-ops-01 sshd[26891]: Failed password for invalid user pi from 198.51.100.23 port 31124 ssh2
+Nov 14 00:27:42 jump-ops-01 sshd[20327]: Failed password for invalid user test from 198.51.100.23 port 41908 ssh2
+Nov 14 00:27:49 jump-ops-01 sshd[11202]: Failed password for invalid user pi from 198.51.100.23 port 51899 ssh2
+Nov 14 00:27:56 jump-ops-01 sshd[27223]: Failed password for invalid user oracle from 198.51.100.23 port 38678 ssh2
+Nov 14 00:28:03 jump-ops-01 sshd[11628]: Failed password for invalid user pi from 198.51.100.23 port 53461 ssh2
+Nov 14 00:28:10 jump-ops-01 sshd[7853]: Failed password for invalid user test from 198.51.100.23 port 51289 ssh2
+Nov 14 00:28:17 jump-ops-01 sshd[2379]: Failed password for invalid user ubuntu from 198.51.100.23 port 57912 ssh2
+Nov 14 00:28:24 jump-ops-01 sshd[27353]: Failed password for invalid user oracle from 198.51.100.23 port 47923 ssh2
+Nov 14 00:28:31 jump-ops-01 sshd[24008]: Failed password for invalid user test from 198.51.100.23 port 40679 ssh2
+Nov 14 00:28:38 jump-ops-01 sshd[11464]: Failed password for invalid user test from 198.51.100.23 port 45169 ssh2
+Nov 14 00:28:45 jump-ops-01 sshd[24073]: Failed password for invalid user ubuntu from 198.51.100.23 port 51215 ssh2
+Nov 14 00:28:52 jump-ops-01 sshd[10974]: Failed password for invalid user test from 198.51.100.23 port 41399 ssh2
+Nov 14 00:28:59 jump-ops-01 sshd[26177]: Failed password for invalid user pi from 198.51.100.23 port 41324 ssh2
+Nov 14 00:29:06 jump-ops-01 sshd[29619]: Failed password for invalid user oracle from 198.51.100.23 port 41470 ssh2
+Nov 14 00:29:13 jump-ops-01 sshd[30408]: Failed password for invalid user root from 198.51.100.23 port 58505 ssh2
+Nov 14 00:29:20 jump-ops-01 sshd[13936]: Failed password for invalid user pi from 198.51.100.23 port 44738 ssh2
+Nov 14 00:29:27 jump-ops-01 sshd[6648]: Failed password for invalid user test from 198.51.100.23 port 46978 ssh2
+Nov 14 00:29:34 jump-ops-01 sshd[8509]: Failed password for invalid user ubuntu from 198.51.100.23 port 35445 ssh2
+Nov 14 00:29:41 jump-ops-01 sshd[17638]: Failed password for invalid user test from 198.51.100.23 port 57979 ssh2
+Nov 14 00:29:48 jump-ops-01 sshd[4583]: Failed password for invalid user test from 198.51.100.23 port 52656 ssh2
+Nov 14 00:29:55 jump-ops-01 sshd[25932]: Failed password for invalid user pi from 198.51.100.23 port 51982 ssh2
+Nov 14 00:30:02 jump-ops-01 sshd[22210]: Failed password for invalid user oracle from 198.51.100.23 port 35630 ssh2
+Nov 14 00:30:09 jump-ops-01 sshd[23808]: Failed password for invalid user ubuntu from 198.51.100.23 port 46923 ssh2
+Nov 14 00:30:16 jump-ops-01 sshd[22438]: Failed password for invalid user oracle from 198.51.100.23 port 39917 ssh2
+Nov 14 00:30:23 jump-ops-01 sshd[30414]: Failed password for invalid user ubuntu from 198.51.100.23 port 55385 ssh2
+Nov 14 00:30:30 jump-ops-01 sshd[25606]: Failed password for invalid user pi from 198.51.100.23 port 38870 ssh2
+Nov 14 00:30:37 jump-ops-01 sshd[7243]: Failed password for invalid user admin from 198.51.100.23 port 36409 ssh2
+Nov 14 00:30:44 jump-ops-01 sshd[22449]: Failed password for invalid user ubuntu from 198.51.100.23 port 44452 ssh2
+Nov 14 00:30:51 jump-ops-01 sshd[9177]: Failed password for invalid user pi from 198.51.100.23 port 35922 ssh2
+Nov 14 00:30:58 jump-ops-01 sshd[22672]: Failed password for invalid user pi from 198.51.100.23 port 35915 ssh2
+Nov 14 00:31:05 jump-ops-01 sshd[17452]: Failed password for invalid user pi from 198.51.100.23 port 31371 ssh2
+Nov 14 00:31:05 jump-ops-01 sshd[29915]: Failed password for svc_backup from 203.0.113.140 port 52358 ssh2
+Nov 14 00:31:09 jump-ops-01 sshd[8437]: Failed password for svc_backup from 203.0.113.140 port 53580 ssh2
+Nov 14 00:31:12 jump-ops-01 sshd[3774]: Failed password for invalid user root from 198.51.100.23 port 35431 ssh2
+Nov 14 00:31:13 jump-ops-01 sshd[11714]: Failed password for svc_backup from 203.0.113.140 port 59455 ssh2
+Nov 14 00:31:17 jump-ops-01 sshd[29198]: Failed password for svc_backup from 203.0.113.140 port 45239 ssh2
+Nov 14 00:31:19 jump-ops-01 sshd[12398]: Failed password for invalid user root from 198.51.100.23 port 33631 ssh2
+Nov 14 00:31:21 jump-ops-01 sshd[4164]: Failed password for svc_backup from 203.0.113.140 port 54844 ssh2
+Nov 14 00:31:25 jump-ops-01 sshd[29403]: Failed password for svc_backup from 203.0.113.140 port 39950 ssh2
+Nov 14 00:31:26 jump-ops-01 sshd[8336]: Failed password for invalid user root from 198.51.100.23 port 45815 ssh2
+Nov 14 00:31:29 jump-ops-01 sshd[24761]: Failed password for svc_backup from 203.0.113.140 port 30105 ssh2
+Nov 14 00:31:33 jump-ops-01 sshd[15614]: Failed password for invalid user ubuntu from 198.51.100.23 port 31168 ssh2
+Nov 14 00:31:33 jump-ops-01 sshd[16182]: Failed password for svc_backup from 203.0.113.140 port 55526 ssh2
+Nov 14 00:31:37 jump-ops-01 sshd[11383]: Failed password for svc_backup from 203.0.113.140 port 49074 ssh2
+Nov 14 00:31:40 jump-ops-01 sshd[14461]: Failed password for invalid user oracle from 198.51.100.23 port 41504 ssh2
+Nov 14 00:31:41 jump-ops-01 sshd[27582]: Failed password for svc_backup from 203.0.113.140 port 51246 ssh2
+Nov 14 00:31:45 jump-ops-01 sshd[31841]: Failed password for svc_backup from 203.0.113.140 port 45481 ssh2
+Nov 14 00:31:47 jump-ops-01 sshd[4358]: Failed password for invalid user pi from 198.51.100.23 port 50047 ssh2
+Nov 14 00:31:49 jump-ops-01 sshd[6675]: Failed password for svc_backup from 203.0.113.140 port 40189 ssh2
+Nov 14 00:31:53 jump-ops-01 sshd[17676]: Failed password for svc_backup from 203.0.113.140 port 35421 ssh2
+Nov 14 00:31:54 jump-ops-01 sshd[9793]: Failed password for invalid user ubuntu from 198.51.100.23 port 36696 ssh2
+Nov 14 00:31:57 jump-ops-01 sshd[19992]: Failed password for svc_backup from 203.0.113.140 port 52781 ssh2
+Nov 14 00:32:01 jump-ops-01 sshd[14255]: Failed password for invalid user pi from 198.51.100.23 port 59595 ssh2
+Nov 14 00:32:01 jump-ops-01 sshd[18308]: Failed password for svc_backup from 203.0.113.140 port 59120 ssh2
+Nov 14 00:32:05 jump-ops-01 sshd[19627]: Failed password for svc_backup from 203.0.113.140 port 40837 ssh2
+Nov 14 00:32:08 jump-ops-01 sshd[15283]: Failed password for invalid user admin from 198.51.100.23 port 41485 ssh2
+Nov 14 00:32:09 jump-ops-01 sshd[15944]: Failed password for svc_backup from 203.0.113.140 port 35030 ssh2
+Nov 14 00:32:13 jump-ops-01 sshd[19740]: Failed password for svc_backup from 203.0.113.140 port 49197 ssh2
+Nov 14 00:32:15 jump-ops-01 sshd[15436]: Failed password for invalid user test from 198.51.100.23 port 58044 ssh2
+Nov 14 00:32:17 jump-ops-01 sshd[3591]: Failed password for svc_backup from 203.0.113.140 port 56601 ssh2
+Nov 14 00:32:21 jump-ops-01 sshd[26006]: Failed password for svc_backup from 203.0.113.140 port 32241 ssh2
+Nov 14 00:32:22 jump-ops-01 sshd[29242]: Failed password for invalid user admin from 198.51.100.23 port 52572 ssh2
+Nov 14 00:32:25 jump-ops-01 sshd[10755]: Failed password for svc_backup from 203.0.113.140 port 37537 ssh2
+Nov 14 00:32:29 jump-ops-01 sshd[3181]: Failed password for invalid user ubuntu from 198.51.100.23 port 42251 ssh2
+Nov 14 00:32:29 jump-ops-01 sshd[4791]: Failed password for svc_backup from 203.0.113.140 port 56856 ssh2
+Nov 14 00:32:33 jump-ops-01 sshd[4061]: Failed password for svc_backup from 203.0.113.140 port 55944 ssh2
+Nov 14 00:32:36 jump-ops-01 sshd[11875]: Failed password for invalid user ubuntu from 198.51.100.23 port 50105 ssh2
+Nov 14 00:32:37 jump-ops-01 sshd[2837]: Failed password for svc_backup from 203.0.113.140 port 51744 ssh2
+Nov 14 00:32:41 jump-ops-01 sshd[25678]: Failed password for svc_backup from 203.0.113.140 port 40913 ssh2
+Nov 14 00:32:43 jump-ops-01 sshd[19865]: Failed password for invalid user admin from 198.51.100.23 port 39675 ssh2
+Nov 14 00:32:45 jump-ops-01 sshd[4251]: Failed password for svc_backup from 203.0.113.140 port 44068 ssh2
+Nov 14 00:32:49 jump-ops-01 sshd[24978]: Failed password for svc_backup from 203.0.113.140 port 43279 ssh2
+Nov 14 00:32:50 jump-ops-01 sshd[21034]: Failed password for invalid user ubuntu from 198.51.100.23 port 41120 ssh2
+Nov 14 00:32:53 jump-ops-01 sshd[3602]: Failed password for svc_backup from 203.0.113.140 port 45947 ssh2
+Nov 14 00:32:57 jump-ops-01 sshd[28821]: Failed password for invalid user test from 198.51.100.23 port 41521 ssh2
+Nov 14 00:32:57 jump-ops-01 sshd[29592]: Failed password for svc_backup from 203.0.113.140 port 34042 ssh2
+Nov 14 00:33:01 jump-ops-01 sshd[9183]: Failed password for svc_backup from 203.0.113.140 port 34009 ssh2
+Nov 14 00:33:04 jump-ops-01 sshd[15410]: Failed password for invalid user root from 198.51.100.23 port 43733 ssh2
+Nov 14 00:33:05 jump-ops-01 sshd[23159]: Failed password for svc_backup from 203.0.113.140 port 50137 ssh2
+Nov 14 00:33:09 jump-ops-01 sshd[5642]: Failed password for svc_backup from 203.0.113.140 port 57012 ssh2
+Nov 14 00:33:11 jump-ops-01 sshd[19641]: Failed password for invalid user ubuntu from 198.51.100.23 port 51046 ssh2
+Nov 14 00:33:13 jump-ops-01 sshd[31322]: Failed password for svc_backup from 203.0.113.140 port 53345 ssh2
+Nov 14 00:33:17 jump-ops-01 sshd[11584]: Failed password for svc_backup from 203.0.113.140 port 34411 ssh2
+Nov 14 00:33:18 jump-ops-01 sshd[6656]: Failed password for invalid user test from 198.51.100.23 port 45318 ssh2
+Nov 14 00:33:21 jump-ops-01 sshd[16351]: Failed password for svc_backup from 203.0.113.140 port 53126 ssh2
+Nov 14 00:33:25 jump-ops-01 sshd[14541]: Failed password for invalid user root from 198.51.100.23 port 49527 ssh2
+Nov 14 00:33:25 jump-ops-01 sshd[7999]: Failed password for svc_backup from 203.0.113.140 port 34906 ssh2
+Nov 14 00:33:29 jump-ops-01 sshd[8071]: Failed password for svc_backup from 203.0.113.140 port 50008 ssh2
+Nov 14 00:33:32 jump-ops-01 sshd[8525]: Failed password for invalid user ubuntu from 198.51.100.23 port 45631 ssh2
+Nov 14 00:33:33 jump-ops-01 sshd[28281]: Failed password for svc_backup from 203.0.113.140 port 43563 ssh2
+Nov 14 00:33:39 jump-ops-01 sshd[4976]: Failed password for invalid user root from 198.51.100.23 port 49942 ssh2
+Nov 14 00:33:40 jump-ops-01 sshd[7281]: Accepted password for svc_backup from 203.0.113.140 port 51022 ssh2
+Nov 14 00:33:41 jump-ops-01 sshd[4202]: pam_unix(sshd:session): session opened for user svc_backup(uid=1003) by (uid=0)
+Nov 14 00:33:46 jump-ops-01 sshd[31277]: Failed password for invalid user test from 198.51.100.23 port 56910 ssh2
+Nov 14 00:33:53 jump-ops-01 sshd[14512]: Failed password for invalid user pi from 198.51.100.23 port 30031 ssh2
+Nov 14 00:34:00 jump-ops-01 sshd[20540]: Failed password for invalid user admin from 198.51.100.23 port 40683 ssh2
+Nov 14 00:34:07 jump-ops-01 sshd[6610]: Failed password for invalid user ubuntu from 198.51.100.23 port 47675 ssh2
+Nov 14 00:34:14 jump-ops-01 sshd[30721]: Failed password for invalid user test from 198.51.100.23 port 50626 ssh2
+Nov 14 00:34:21 jump-ops-01 sshd[16064]: Failed password for invalid user ubuntu from 198.51.100.23 port 42315 ssh2
+Nov 14 00:34:28 jump-ops-01 sshd[18168]: Failed password for invalid user oracle from 198.51.100.23 port 37416 ssh2
+Nov 14 00:34:35 jump-ops-01 sshd[25209]: Failed password for invalid user test from 198.51.100.23 port 45714 ssh2
+Nov 14 00:34:42 jump-ops-01 sshd[30015]: Failed password for invalid user oracle from 198.51.100.23 port 42579 ssh2
+Nov 14 00:34:49 jump-ops-01 sshd[21462]: Failed password for invalid user root from 198.51.100.23 port 49523 ssh2
+Nov 14 00:34:56 jump-ops-01 sshd[11856]: Failed password for invalid user test from 198.51.100.23 port 54281 ssh2
+Nov 14 00:35:03 jump-ops-01 sshd[15614]: Failed password for invalid user oracle from 198.51.100.23 port 38227 ssh2
+Nov 14 00:35:10 jump-ops-01 sshd[12075]: Failed password for invalid user admin from 198.51.100.23 port 40457 ssh2
+Nov 14 00:35:17 jump-ops-01 sshd[6695]: Failed password for invalid user oracle from 198.51.100.23 port 39384 ssh2
+Nov 14 00:35:24 jump-ops-01 sshd[5993]: Failed password for invalid user oracle from 198.51.100.23 port 30779 ssh2
+Nov 14 00:35:31 jump-ops-01 sshd[16531]: Failed password for invalid user pi from 198.51.100.23 port 50371 ssh2
+Nov 14 00:35:38 jump-ops-01 sshd[3309]: Failed password for invalid user root from 198.51.100.23 port 39604 ssh2
+Nov 14 00:35:45 jump-ops-01 sshd[14857]: Failed password for invalid user root from 198.51.100.23 port 57092 ssh2
+Nov 14 00:35:52 jump-ops-01 sshd[19451]: Failed password for invalid user admin from 198.51.100.23 port 45738 ssh2
+Nov 14 00:35:59 jump-ops-01 sshd[9978]: Failed password for invalid user ubuntu from 198.51.100.23 port 38971 ssh2
+Nov 14 00:36:06 jump-ops-01 sshd[3204]: Failed password for invalid user oracle from 198.51.100.23 port 55621 ssh2
+Nov 14 00:36:13 jump-ops-01 sshd[10771]: Failed password for invalid user root from 198.51.100.23 port 46060 ssh2
+Nov 14 00:36:20 jump-ops-01 sshd[11362]: Failed password for invalid user root from 198.51.100.23 port 53640 ssh2
+Nov 14 00:36:27 jump-ops-01 sshd[21924]: Failed password for invalid user test from 198.51.100.23 port 46130 ssh2
+Nov 14 00:36:34 jump-ops-01 sshd[23131]: Failed password for invalid user oracle from 198.51.100.23 port 46981 ssh2
+Nov 14 00:36:41 jump-ops-01 sshd[26362]: Failed password for invalid user ubuntu from 198.51.100.23 port 58857 ssh2
+Nov 14 00:36:48 jump-ops-01 sshd[26916]: Failed password for invalid user admin from 198.51.100.23 port 30529 ssh2
+Nov 14 00:36:55 jump-ops-01 sshd[11251]: Failed password for invalid user root from 198.51.100.23 port 39853 ssh2
+Nov 14 00:37:02 jump-ops-01 sshd[13014]: Failed password for invalid user ubuntu from 198.51.100.23 port 53200 ssh2
+Nov 14 00:37:09 jump-ops-01 sshd[25962]: Failed password for invalid user ubuntu from 198.51.100.23 port 39726 ssh2
+Nov 14 00:37:16 jump-ops-01 sshd[17215]: Failed password for invalid user ubuntu from 198.51.100.23 port 30872 ssh2
+Nov 14 00:37:23 jump-ops-01 sshd[24339]: Failed password for invalid user test from 198.51.100.23 port 41830 ssh2
+Nov 14 00:37:30 jump-ops-01 sshd[21359]: Failed password for invalid user pi from 198.51.100.23 port 56628 ssh2
+Nov 14 00:37:37 jump-ops-01 sshd[2092]: Failed password for invalid user root from 198.51.100.23 port 31193 ssh2
+Nov 14 00:37:44 jump-ops-01 sshd[16929]: Failed password for invalid user test from 198.51.100.23 port 48128 ssh2
+Nov 14 00:37:51 jump-ops-01 sshd[31096]: Failed password for invalid user pi from 198.51.100.23 port 33525 ssh2
+Nov 14 00:37:58 jump-ops-01 sshd[8264]: Failed password for invalid user pi from 198.51.100.23 port 47877 ssh2
+Nov 14 00:38:05 jump-ops-01 sshd[27506]: Failed password for invalid user admin from 198.51.100.23 port 44079 ssh2
+Nov 14 00:38:12 jump-ops-01 sshd[20862]: Failed password for invalid user oracle from 198.51.100.23 port 49493 ssh2
+Nov 14 00:38:19 jump-ops-01 sshd[22717]: Failed password for invalid user pi from 198.51.100.23 port 53205 ssh2
+Nov 14 00:38:26 jump-ops-01 sshd[30137]: Failed password for invalid user pi from 198.51.100.23 port 45790 ssh2
+Nov 14 00:38:33 jump-ops-01 sshd[14840]: Failed password for invalid user oracle from 198.51.100.23 port 45588 ssh2
+Nov 14 01:14:40 jump-ops-01 sshd[22394]: Accepted publickey for svc_backup from 203.0.113.140 port 51877 ssh2: RSA SHA256:Zx91kQ

@@ -1,0 +1,146 @@
+{
+  "1.q1": {
+    "prompt": "Which alerts are P1? (IDs, comma separated)",
+    "kind": "list",
+    "hash": "0cddce9ed2226b7c463d22b7a16d9fd3e81f1275078524e5a3a1f728d8df21ea",
+    "hint": "Score = impact x urgency. Drop duplicates first."
+  },
+  "1.q2": {
+    "prompt": "How many alerts did you drop as duplicates?",
+    "kind": "text",
+    "hash": "43dff573126544cba809aba52c62d60b63ebac4df076e078f160afaa11bcbe38",
+    "hint": "Same rule, same host, within 10 minutes of the previous one."
+  },
+  "1.q3": {
+    "prompt": "Which alert fired on a host that is not in the inventory?",
+    "kind": "text",
+    "hash": "17386861cbab21032400f087c77111d5cbc1dbd3c419158c972e786880dffeba",
+    "hint": ""
+  },
+  "1.q4": {
+    "prompt": "Which P1 is on a crown jewel and needs the CERT on-call right now?",
+    "kind": "text",
+    "hash": "04fe02d3636002d645e40a8a745bf9fa143e2f9fa186f1d5f04bb27feeb3b285",
+    "hint": ""
+  },
+  "2.q1": {
+    "prompt": "Which IP handed the mail to our gateway? (the first external hop)",
+    "kind": "text",
+    "hash": "d4fc3d4d71c0e459a8ce496a1d3aa137193a84ef3f234552efc9306aad427a0c",
+    "hint": "Received headers are read bottom-up; the top ones are ours."
+  },
+  "2.q2": {
+    "prompt": "Which host collects the password? (hostname only)",
+    "kind": "text",
+    "hash": "862254d1f8b789f9b2b51bbfedffea95480f2b5869de703af148886f44023578",
+    "hint": "The link is a redirect. URL-decode the u= parameter."
+  },
+  "2.q3": {
+    "prompt": "What did DMARC say? (one word)",
+    "kind": "text",
+    "hash": "90a0d0e0844586d4934f51f9eaa7f061f9b4ee2642b19f47ec98d22d9740e5a9",
+    "hint": ""
+  },
+  "2.q4": {
+    "prompt": "Who owns this case: abuse or cert?",
+    "kind": "text",
+    "hash": "e97e7f3a402ccf181ef0d5557a86f051168da9ec07704653ff8d66f0a5d55259",
+    "hint": "Look at who the mail targets and what it tries to steal."
+  },
+  "3.q1": {
+    "prompt": "Which agent swapped the victim's SIM?",
+    "kind": "text",
+    "hash": "8f92de0ff416b3d3d92aa204576035bae0922f62da86f806303a1611ca140edc",
+    "hint": ""
+  },
+  "3.q2": {
+    "prompt": "How many SIM swaps with override did that agent do in the 24 hours up to the victim's swap?",
+    "kind": "text",
+    "hash": "a59ad7d11477e22e1a86112c7cd5a141d42d9b96600b9685d569703182502d6d",
+    "hint": ""
+  },
+  "3.q3": {
+    "prompt": "Whole minutes between the SIM swap and the first successful login from the new device?",
+    "kind": "text",
+    "hash": "90cb526696e8622c6848635b6c325efab94b00c0c85ca86b00bd2960c33adb29",
+    "hint": "Round down."
+  },
+  "3.q4": {
+    "prompt": "Which store should be visited first?",
+    "kind": "text",
+    "hash": "cad928ceb6f90f9ca482396ba5264c57f4078a75a993acaa911409388c7001c9",
+    "hint": ""
+  },
+  "4.q1": {
+    "prompt": "Which customer IP is under attack?",
+    "kind": "text",
+    "hash": "62ea526b7016725ca42ffffb53d083f939721948d8689e04e0a5cfdc38e916cf",
+    "hint": ""
+  },
+  "4.q2": {
+    "prompt": "Which protocol and source port do the attackers abuse? (format proto/port)",
+    "kind": "text",
+    "hash": "a86f0d4176fb6b1b23271a6c464fcbcf616e12971db08234f3c2e98deee13855",
+    "hint": ""
+  },
+  "4.q3": {
+    "prompt": "How many unique reflectors take part?",
+    "kind": "text",
+    "hash": "4fab227d94e9e58e96be67f98786b82556bba6d59a3991fcb02bf15a9c77de2f",
+    "hint": ""
+  },
+  "4.q4": {
+    "prompt": "Which reflector sent the most bytes to the victim?",
+    "kind": "text",
+    "hash": "bc632766890b944c8f7da64feb6a41454391acd7e378e2f31852a99ddd2d6d4d",
+    "hint": ""
+  },
+  "5.q1": {
+    "prompt": "Which IP got in?",
+    "kind": "text",
+    "hash": "12ad2325e6ea683e5962891b299b9847c0668b803505f2fa039696016e9de07f",
+    "hint": "One IP only fails. The other one also succeeds."
+  },
+  "5.q2": {
+    "prompt": "Which account was taken over?",
+    "kind": "text",
+    "hash": "518e29a772ee6dedb8cb9704a81fdaba2ea1b1068abafdd1b2b14759981d43c5",
+    "hint": ""
+  },
+  "5.q3": {
+    "prompt": "Time of the first successful password login (HH:MM:SS, as in the log)",
+    "kind": "text",
+    "hash": "23d81904548e3ff096df828f7cbf184f777160eb2b07b736efd59b71570a0bdf",
+    "hint": ""
+  },
+  "5.q4": {
+    "prompt": "Which domain does the cron job call home to?",
+    "kind": "text",
+    "hash": "e2bce2710e3e4dd356080d7cec5ecf05b4e868ab2245f5b3f582395e98a52e18",
+    "hint": "Decode the base64 string."
+  },
+  "5.q5": {
+    "prompt": "Which second foothold did the attacker add besides cron? (file path, use ~ for home)",
+    "kind": "text",
+    "hash": "77cd7a80791daa4ff4d5b1206bcda53676a1596f97cce04ec99829e79ce3458f",
+    "hint": ""
+  },
+  "6.q1": {
+    "prompt": "Aware at 2026-11-14 03:12 CET. Early warning deadline in UTC? (YYYY-MM-DD HH:MM)",
+    "kind": "text",
+    "hash": "6e6cf95ca070f99523302917533f869592d6b35f028a1f510c5146fbfedfbee0",
+    "hint": "CET is UTC+1 in November."
+  },
+  "6.q2": {
+    "prompt": "Incident notification deadline in UTC? (YYYY-MM-DD HH:MM)",
+    "kind": "text",
+    "hash": "add4bba5e036b62d2f2097f6bcd7113a67520f8b6e943b1baf7de4c7916f1630",
+    "hint": ""
+  },
+  "6.q3": {
+    "prompt": "If you send the notification exactly at that deadline, final report due date? (YYYY-MM-DD)",
+    "kind": "text",
+    "hash": "83f340e3fd3e061c2f3e306c6b936b127313bfbe99a7a9f7cf7f80167e128724",
+    "hint": "One month after the incident notification."
+  }
+}

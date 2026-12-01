@@ -1,0 +1,28 @@
+Received: from mx-in-02.nkt.example (10.20.0.12) by mail-store-01.nkt.example
+ (10.20.1.4) with ESMTP id 4F2A91C; Sat, 14 Nov 2026 03:28:51 +0100
+Received: from mail.nkt-it-support.example (203.0.113.77) by mx-in-02.nkt.example
+ (10.20.0.12) with ESMTPS id 77B0E21; Sat, 14 Nov 2026 03:28:49 +0100
+Received: from [10.9.9.9] (unknown [10.9.9.9]) by mail.nkt-it-support.example
+ with ESMTPSA id 1; Sat, 14 Nov 2026 02:28:40 +0000
+Authentication-Results: mx-in-02.nkt.example;
+ spf=fail (sender IP is 203.0.113.77) smtp.mailfrom=nkt.example;
+ dkim=none (message not signed);
+ dmarc=fail action=quarantine header.from=nkt.example
+From: "NKT Servicedesk" <servicedesk@nkt.example>
+Reply-To: <helpdesk@nkt-it-support.example>
+To: <j.devries@nkt.example>
+Subject: Actie vereist: je wachtwoord verloopt vandaag
+Date: Sat, 14 Nov 2026 02:28:38 +0000
+Message-ID: <a81f3c2e.4471@nkt-it-support.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj4KPHA+QmVzdGUgY29sbGVnYSw8
+L3A+CjxwPkplIHdhY2h0d29vcmQgdm9vciBoZXQgTktULW5ldHdlcmsgdmVybG9vcHQgPGI+dmFu
+ZGFhZyBvbSAxNzowMDwvYj4uClZlcmxlbmcgaGV0IG51LCBhbmRlcnMgdmVybGllcyBqZSB0b2Vn
+YW5nIHRvdCBqZSBtYWlsIGVuIFZQTi48L3A+CjxwPjxhIGhyZWY9Imh0dHBzOi8vY2xpY2subWFp
+bHRyYWNrLmV4YW1wbGUvcj91PWh0dHBzJTNBJTJGJTJGbG9naW4ubmt0LXNzby5leGFtcGxlJTJG
+YWRmcyUyRmxzJTNGdXNlciUzRGouZGV2cmllcyUyNnJlZiUzRHB3ZXhwaXJ5Ij5XYWNodHdvb3Jk
+IHZlcmxlbmdlbjwvYT48L3A+CjxwPk1ldCB2cmllbmRlbGlqa2UgZ3JvZXQsPGJyPk5LVCBTZXJ2
+aWNlZGVzazwvcD4KPC9ib2R5PjwvaHRtbD4=

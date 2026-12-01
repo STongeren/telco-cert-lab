@@ -1,0 +1,14 @@
+hostname,role,criticality,status
+core-dns-01,recursive DNS resolver,crown,active
+core-dns-02,recursive DNS resolver,crown,active
+bng-ams-03,broadband network gateway,crown,active
+hlr-db-01,subscriber database (HLR/HSS),crown,active
+crm-app-02,customer care CRM,high,active
+mail-gw-01,mail gateway,high,active
+jump-ops-01,ops jump host,high,active
+vpn-gw-01,employee VPN,high,active
+web-mijn-01,customer portal front end,medium,active
+build-ci-04,CI runner,medium,active
+wiki-int-01,internal wiki,low,active
+kiosk-shop-117,store kiosk,low,active
+print-hil-2,office printer,low,active

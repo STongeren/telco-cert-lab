@@ -1,0 +1,17 @@
+alert_id,time_utc,source,rule,host,confidence
+A-101,2026-11-14T00:12:04Z,Sentinel,Impossible travel,vpn-gw-01,likely
+A-102,2026-11-14T00:31:40Z,Splunk,SSH brute force,jump-ops-01,confirmed
+A-103,2026-11-14T00:36:02Z,Splunk,SSH brute force,jump-ops-01,confirmed
+A-104,2026-11-14T01:05:17Z,IDS,DNS amplification inbound,core-dns-01,likely
+A-105,2026-11-14T01:40:55Z,Sentinel,Many SIM swaps by one agent,crm-app-02,confirmed
+A-106,2026-11-14T02:02:31Z,IDS,Port scan,print-hil-2,unverified
+A-107,2026-11-14T02:15:09Z,Sentinel,New admin on subscriber DB,hlr-db-01,unverified
+A-108,2026-11-14T02:20:44Z,EDR,Encoded PowerShell,kiosk-shop-117,likely
+A-109,2026-11-14T02:58:12Z,EDR,Credential dumping tool,lab-test-99,likely
+A-110,2026-11-14T03:10:26Z,Splunk,Outbound to known C2,jump-ops-01,confirmed
+A-111,2026-11-14T03:14:50Z,Splunk,Outbound to known C2,jump-ops-01,confirmed
+A-112,2026-11-14T03:30:03Z,Sentinel,Phishing link clicked,mail-gw-01,likely
+A-113,2026-11-14T03:50:38Z,IDS,Port scan,print-hil-2,unverified
+A-114,2026-11-14T04:05:21Z,Sentinel,Route leak announced,bng-ams-03,confirmed
+A-115,2026-11-14T04:40:12Z,Splunk,SSH brute force,jump-ops-01,confirmed
+A-116,2026-11-14T05:02:47Z,Sentinel,Mailbox forwarding rule,wiki-int-01,confirmed
