@@ -34,6 +34,10 @@ python check.py status
 
 Answers are checked against salted hashes, so the repo does not give them away. After two wrong tries you get a hint.
 
+## Where this is going
+
+This lab is a proof of concept for an exercise range that a telco CERT can use to onboard new analysts. See the [roadmap](ROADMAP.md).
+
 ## Rebuild the data
 
 All data comes from one seeded script, so it is the same on every machine:
