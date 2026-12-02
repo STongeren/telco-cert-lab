@@ -1,5 +1,7 @@
 # telco-cert-lab
 
+[Nederlands, in gewone woorden](LEESMIJ.md)
+
 Six hands-on missions that follow one night at the CERT of a Dutch telco: from the first alert at the SOC to the report to the government.
 
 ![flow](docs/flow.svg)
